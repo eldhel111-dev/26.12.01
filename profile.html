@@ -10,6 +10,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>이정환 | 프로필</title>
+    <link rel="stylesheet" href="css/style.css">
   </head>
   <body>
     <!-- 페이지의 머릿말 -->
@@ -27,8 +28,10 @@
     <!-- 실제 컨텐츠 -->
      <main>
         <selection id="about">
-            <h2>안녕하세요. 이정환입니다.</h2>
-            <p>백엔드 개발 지망생입니다.</p>
+            <div class="profile-body">
+                <h2>안녕하세요. 이정환입니다.</h2>
+                <p>백엔드 개발 지망생입니다.</p>
+            </div>
             <p>백엔드 개발 지망생입니다.</p>
             <p>백엔드 개발 지망생입니다.</p>
             <p>백엔드 개발 지망생입니다.</p>
@@ -46,12 +49,22 @@
                 <p>물류관리 시스템</p>
             </article>
         </selection>
+        
+        <div class="card-list">
+            <article class="work-card"><h4>할 일 목록</h4></article>
+            <article class="work-card"><h4>TIL 사이트 제작</h4></article>
+            <article class="work-card"><h4>포트 폴리오 완성</h4></article>
+            <article class="work-card"><h4>스터디 신청 폼</h4></article>
+        </div>
 
         <section id="contact">
             <h2>연락처</h2>
             <address>
                 <a href="mailto:eldhel111@gmail.com">eldhel111@gmail.com</a>
             </address>
+            <p>
+                <button type="submit" class="btn">글남기기</button>
+            </p>
         </section>
      </main>
      <footer>
